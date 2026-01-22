@@ -1,0 +1,175 @@
+/* الخط بين الصورة والكارد */
+.testimonial-card {
+  position: relative;
+}
+
+.testimonial-card::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 120px;
+  height: 2px;
+  background-color: #3f9065;
+  transform: translateY(-50%);
+}
+
+@media (max-width: 1277px) {
+  .testimonial-card::before {
+    display: none;
+  }
+}
+
+/* ================= Avatars ================= */
+
+.avatars {
+  position: relative;
+  width: 320px;
+  height: 320px;
+}
+
+.avatars img {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  cursor: pointer;
+
+  transition:
+    top 0.5s ease,
+    left 0.5s ease,
+    right 0.5s ease,
+    bottom 0.5s ease,
+    transform 0.5s ease;
+}
+
+/* positions */
+.avatars img:nth-child(1) {
+  top: 0;
+  left: 25%;
+  transform: translateX(-50%);
+}
+
+.avatars img:nth-child(2) {
+  top: 0;
+  right: 25%;
+  transform: translateX(50%);
+}
+
+.avatars img:nth-child(3) {
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+}
+
+.avatars img:nth-child(4) {
+  bottom: 0;
+  right: 25%;
+  transform: translateX(50%);
+}
+
+.avatars img:nth-child(5) {
+  bottom: 0;
+  left: 25%;
+  transform: translateX(-50%);
+}
+
+.avatars img:nth-child(6) {
+  top: 50%;
+  left: 30%;
+  transform: translateY(-50%);
+  width: 50px !important;
+  height: 50px;
+  object-fit: contain;
+}
+
+/* active avatar */
+.avatars img.active {
+  top: 50%;
+  left: 0;
+  right: auto;
+  bottom: auto;
+  transform: translate(-50%, -50%) scale(1.4);
+  z-index: 10;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .testimonial-card::before {
+    content: "";
+    position: absolute;
+
+    left: 50%;
+    top: 40%;
+
+    width: 2px;        /* سمك الخط */
+    height: 120px;     /* طوله */
+
+    background-color: #3f9065;
+
+    transform: translateX(-50%);
+  }
+  .avatars {
+    width: 260px;
+    height: 260px;
+  }
+
+  .avatars img {
+    width: 65px;
+    height: 65px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .avatars {
+    width: 220px;
+    height: 220px;
+  }
+
+  .avatars img {
+    width: 55px;
+    height: 55px;
+  }
+
+  /* نرفع الصور شوية */
+  .avatars img:nth-child(1),
+  .avatars img:nth-child(2),
+  .avatars img:nth-child(3) {
+    top: 10px;
+  }
+
+  .avatars img:nth-child(3) {
+    top: 50%;
+    right: 35%;
+    transform: translateY(-50%);
+  }
+
+  .avatars img:nth-child(4) {
+    bottom: 0;
+    right: 5%;
+    transform: translateX(50%);
+  }
+
+  .avatars img:nth-child(5) {
+    bottom: 0;
+    left: 5%;
+    transform: translateX(-50%);
+  }
+
+  .avatars img:nth-child(6) {
+  top: 20%;
+  left: 0;
+  transform: translateY(-50%);
+  
+}
+
+
+  /* active في النص */
+  .avatars img.active {
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1.25);
+    z-index: 10;
+  }
+}

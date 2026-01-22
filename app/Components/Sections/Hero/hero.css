@@ -1,0 +1,30 @@
+.custom-swiper .swiper-button-prev,
+.custom-swiper .swiper-button-next {
+  width: 42px;
+  height: 42px;
+  background-color: #3f9065;
+  border-radius: 50%;
+  border: 1px solid #fff;
+}
+.custom-swiper .swiper-button-prev svg,
+.custom-swiper .swiper-button-next svg {
+  color: #fff;
+  width: 8px;
+}
+.custom-swiper .swiper-button-prev {
+  margin-inline-start: 20px;
+}
+
+.custom-swiper .swiper-button-next {
+  margin-inline-end: 20px !important;
+}
+
+@media (max-width: 767px) {
+  .custom-swiper .swiper-button-prev,
+  .custom-swiper .swiper-button-next {
+    width: 27.93px;
+    height: 27.93px;
+    top: 50% !important;
+    transform: translateY(50%);
+  }
+}

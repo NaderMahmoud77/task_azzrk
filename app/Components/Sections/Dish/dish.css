@@ -1,0 +1,36 @@
+.dish-swiper .swiper-button-prev,
+.dish-swiper .swiper-button-next {
+  width: 42px;
+  height: 42px;
+  background-color: #3f9065;
+  border-radius: 50%;
+  border: 1px solid #fff;
+}
+.dish-swiper .swiper-button-prev svg,
+.dish-swiper .swiper-button-next svg {
+  color: #fff;
+  width: 8px;
+}
+.dish-swiper .swiper-button-prev {
+  margin-inline-start: -20px;
+  margin-top: 21px !important;
+}
+
+.dish-swiper .swiper-button-next {
+  margin-inline-end: -20px !important;
+}
+
+@media (max-width: 767px) {
+  .dish-swiper .swiper-button-prev,
+  .dish-swiper .swiper-button-next {
+    display: none;
+  }
+}
+@media (max-width: 1200px) {
+  .dish-swiper .swiper-button-prev {
+    margin-inline-start: 0px !important;
+  }
+  .dish-swiper .swiper-button-next {
+    margin-inline-end: 0px !important;
+  }
+}
