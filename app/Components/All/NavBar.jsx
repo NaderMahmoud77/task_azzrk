@@ -2,7 +2,7 @@
 import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
 import MenuIcon from "@mui/icons-material/Menu";
 
-export function NavBar() {
+export function NavBar({ toggleDrawer }) {
   // Links Data
   let navLinks = [
     { title: "الأطباق الرئيسية" },
@@ -25,7 +25,7 @@ export function NavBar() {
       {/* NavBar content goes here */}
       <div className="container mx-auto px-4 xl:px-12 flex justify-between items-center">
         {/* Logo */}
-        <div className="logo w-[98.41px] h-[49px lg:w-[153.44px] lg:h-[76.39px] cursor-pointer">
+        <div className="w-[98.41px] h-12.25 lg:w-[153.44px] lg:h-[76.39px] cursor-pointer">
           <img src="/images/all/logo.png" alt="" />
         </div>
         {/* Links */}
@@ -58,7 +58,7 @@ export function NavBar() {
             ))}
           </div>
           {/* Menu Icon */}
-          <div className="lg:hidden">
+          <div className="lg:hidden cursor-pointer" onClick={toggleDrawer}>
             <MenuIcon sx={{ fontSize: 32 }} />
           </div>
         </div>

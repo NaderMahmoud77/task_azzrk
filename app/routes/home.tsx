@@ -7,6 +7,7 @@ export function meta({}: Route.MetaArgs) {
   ];
 }
 
+import { useState } from "react";
 // Import components
 import { InfoBar } from "~/Components/All/InfoBar";
 import { NavBar } from "~/Components/All/NavBar";
@@ -15,14 +16,22 @@ import { TitleSections } from "~/Components/All/TitleSections";
 import { DishSections } from "~/Components/Sections/Dish/DishSection";
 import { MealsSection } from "~/Components/Sections/Meals/MealsSection";
 import { Footer } from "~/Components/All/Footer";
-import {TestimonialSection} from '~/Components/Sections/Testimonial/TestimonialSection'
+import { TestimonialSection } from "~/Components/Sections/Testimonial/TestimonialSection";
+import { DrawerPage } from "~/Components/All/Drawer";
 
 // Home component
 export default function Home() {
+  let [openDrawer, setOpenDrawer] = useState(false);
+
+  function toggleDrawer() {
+    setOpenDrawer((prev) => !prev);
+  }
+
   return (
     <div className="overflow-hidden">
       <InfoBar />
-      <NavBar />
+      <NavBar toggleDrawer={toggleDrawer} />
+      <DrawerPage openDrawer={openDrawer} setOpenDrawer={setOpenDrawer} />
       <HeroSection />
       {/* Title Sections */}
       <TitleSections subtitle="من المذاق الشرقي الأصيل إلى النكهات العالمية… في سفرة، كل طبق هو حكاية">
