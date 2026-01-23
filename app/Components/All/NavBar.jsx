@@ -21,9 +21,9 @@ export function NavBar() {
 
   // JSX Return
   return (
-    <nav className="bg-white">
+    <nav className="bg-white relative py-2 lg:py-0 lg:h-25 flex items-center">
       {/* NavBar content goes here */}
-      <div className="container mx-auto px-4 lg:px-0 py-2 flex justify-between items-center">
+      <div className="container mx-auto px-4 xl:px-12 flex justify-between items-center">
         {/* Logo */}
         <div className="logo w-[98.41px] h-[49px lg:w-[153.44px] lg:h-[76.39px] cursor-pointer">
           <img src="/images/all/logo.png" alt="" />
@@ -62,6 +62,10 @@ export function NavBar() {
             <MenuIcon sx={{ fontSize: 32 }} />
           </div>
         </div>
+      </div>
+      {/* Design */}
+      <div className="absolute -right-4 bottom-3 hidden xl:block">
+        <img src="/images/all/design_right.png" alt="design_right" />
       </div>
     </nav>
   );

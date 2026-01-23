@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 // data Meals Section
 import { mealsData } from "../../../Data/Meals";
 // css
-import './meals.css'
+import "./meals.css";
 
 // ===== Meals Section Component ===== //
 export function MealsSection() {
@@ -27,22 +27,16 @@ export function MealsSection() {
   // JSX Meals Section
   return (
     <>
-      <section className="container mx-auto px-4  mt-8 mb-16">
+      <section className="container mx-auto px-4 xl:px-12 mt-8 mb-16">
         {/* == Product Cards == */}
         <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 md:gap-6 justify-center items-center">
           {mealsDataFiltered.map((meal) => (
-            <div key={meal.id} className="group p-4 mb-4">
-              <div
-                className="clip-card w-[172.13px] h-[206px] md:w-[285px] md:h-[347px]
-  bg-[#F7F2E2] mx-auto group-hover:bg-[#3F9065]
-  duration-500 flex justify-center items-center
-  relative overflow-hidden"
-              >
-                {" "}
+            <div key={meal.id} className="group mb-4">
+              <div className="clip-card  h-51.5 md:w-71.25 md:h-86.75 bg-[#F7F2E2] mx-auto group-hover:bg-[#3F9065]  duration-500 flex justify-center items-center  relative overflow-hidden">
                 <img
                   src={meal.image}
                   alt={meal.name}
-                  className="w-[136.28px] h-[118.64px] md:w-55.5 md:h-56 object-cover group-hover:-rotate-10 duration-600"
+                  className="w-[118.28px] h-[100.64px] sm:w-[136.28px] sm:h-[118.64px]  md:w-55.5 md:h-56 object-cover group-hover:-rotate-10 duration-600"
                   loading="lazy"
                 />
                 {/* discount */}

@@ -51,8 +51,9 @@ export function Footer() {
     { icon: <FaFacebookF className="w-5 h-5" />, href: "#" },
   ];
 
+  // JSX Component
   return (
-    <footer className="bg-[#072F25] text-white px-4 md:pt-16 relative overflow-hidden ">
+    <footer className="bg-[#072F25] text-white px-4 xl:px-12 md:pt-16 relative overflow-hidden ">
       <div className="container mx-auto pa-4">
         {/* ===== Header ===== */}
         <div className="grid grid-cols-3 gap-3 items-center mt-3 md:mt-0">
@@ -159,30 +160,71 @@ export function Footer() {
         <div className="flex justify-center md:justify-between items-center flex-wrap py-4 gap-5 ">
           {/* Num */}
           <div className="flex items-center gap-2">
-            <img src="/images/footer/vat.png" alt="vat" className="w-[19.65px] h-[26.21px] object-contain" loading="lazy" />
-            <p className="text-[14px] font-light opacity-80">الرقم الضريبي : 546987552</p>
+            <img
+              src="/images/footer/vat.png"
+              alt="vat"
+              className="w-[19.65px] h-[26.21px] object-contain"
+              loading="lazy"
+            />
+            <p className="text-[14px] font-light opacity-80">
+              الرقم الضريبي : 546987552
+            </p>
           </div>
           {/* CopyRight */}
-          <p className="hidden md:block text-[14px] font-light opacity-80">جميع الحقوق محفوظة</p>
+          <p className="hidden md:block text-[14px] font-light opacity-80">
+            جميع الحقوق محفوظة
+          </p>
           {/* Images */}
           <div className="flex items-center gap-2">
-            <img src="/images/footer/visa.svg" alt="visa" className="w-[57.79px] h-[27.99px] object-contain" loading="lazy"/>
-            <img src="/images/footer/master.svg" alt="master" className="w-[57.79px] h-[27.99px] object-contain" loading="lazy"/>
-            <img src="/images/footer/paypal.svg" alt="paypal" className="w-[57.79px] h-[27.99px] object-contain" loading="lazy"/>
-            <img src="/images/footer/mada.svg" alt="mada" className="w-[57.79px] h-[27.99px] object-contain" loading="lazy"/>
+            <img
+              src="/images/footer/visa.svg"
+              alt="visa"
+              className="w-[57.79px] h-[27.99px] object-contain"
+              loading="lazy"
+            />
+            <img
+              src="/images/footer/master.svg"
+              alt="master"
+              className="w-[57.79px] h-[27.99px] object-contain"
+              loading="lazy"
+            />
+            <img
+              src="/images/footer/paypal.svg"
+              alt="paypal"
+              className="w-[57.79px] h-[27.99px] object-contain"
+              loading="lazy"
+            />
+            <img
+              src="/images/footer/mada.svg"
+              alt="mada"
+              className="w-[57.79px] h-[27.99px] object-contain"
+              loading="lazy"
+            />
           </div>
         </div>
       </div>
 
       {/* Design */}
       <div className="absolute -top-45.5 left-1/2 -translate-x-1/2 w-64.75 h-64.75 hidden md:block">
-        <img src="/images/footer/footer_top.png" alt="footer_img" loading="lazy" />
+        <img
+          src="/images/footer/footer_top.png"
+          alt="footer_img"
+          loading="lazy"
+        />
       </div>
       <div className="w-[119.95px] h-[53.79px] absolute -top-8 -right-4 md:top-4.5 md:right-0">
-        <img src="/images/footer/footer_right.png" alt="footer_img" loading="lazy" />
+        <img
+          src="/images/footer/footer_right.png"
+          alt="footer_img"
+          loading="lazy"
+        />
       </div>
       <div className="w-[64.80px] h-[62.52px] md:w-[119.95px] md:h-[53.79px] absolute bottom-[150.44px] left-0 md:top-[350.44px] md:left-[-31.67px]">
-        <img src="/images/footer/footer_left.png" alt="footer_img" loading="lazy" />
+        <img
+          src="/images/footer/footer_left.png"
+          alt="footer_img"
+          loading="lazy"
+        />
       </div>
     </footer>
   );

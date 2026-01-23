@@ -9,8 +9,6 @@ import { FreeMode, Navigation } from "swiper/modules";
 
 // Dish data
 import { dishes } from "../../../Data/DishData";
-// styles css
-// import "./dish.css";
 // Import Icons
 import NavigateNextIcon from "@mui/icons-material/NavigateNext";
 import NavigateBeforeIcon from "@mui/icons-material/NavigateBefore";
@@ -20,14 +18,14 @@ export function DishSections() {
   // Jsx return
   return (
     <>
-      <div className="container mx-auto mt-16 mb-28 px-4 relative">
+      <div className="container mx-auto mt-16 mb-28 px-4 xl:px-12 relative">
         {/* Prev Button */}
-        <button className="swiper-prev hidden cursor-pointer absolute -left-7.5 top-1/2 -translate-y-1/2 z-20 w-10.5 h-10.5 bg-[#EB1400] rounded-full lg:flex items-center justify-center text-white hover:bg-[#bf1000] duration-300">
+        <button className="swiper-prev hidden cursor-pointer absolute -left-7.5 top-[60%] -translate-y-1/2 w-10.5 h-10.5 bg-[#EB1400] rounded-full xl:flex items-center justify-center text-white hover:bg-[#bf1000] duration-300">
           <NavigateBeforeIcon size={20} />
         </button>
 
         {/* Next Button */}
-        <button className="swiper-next hidden cursor-pointer  absolute -right-10 top-1/2 -translate-y-1/2 z-20 w-10.5 h-10.5 bg-[#EB1400] rounded-full lg:flex items-center justify-center text-white hover:bg-[#bf1000] duration-300">
+        <button className="swiper-next hidden cursor-pointer  absolute -right-7.5 top-[60%] -translate-y-1/2 w-10.5 h-10.5 bg-[#EB1400] rounded-full xl:flex items-center justify-center text-white hover:bg-[#bf1000] duration-300">
           <NavigateNextIcon size={20} />
         </button>
 
@@ -47,7 +45,7 @@ export function DishSections() {
               spaceBetween: 12,
             },
             620: {
-              // md
+              // sm
               slidesPerView: 4,
               spaceBetween: 14,
             },
@@ -64,14 +62,14 @@ export function DishSections() {
             1280: {
               // xl
               slidesPerView: 6,
-              spaceBetween: 18,
+              spaceBetween: 10,
             },
           }}
         >
           {dishes.map((dish) => {
             return (
               <SwiperSlide key={dish.id}>
-                <div className="w-30 h-34.25 md:w-45.75 md:h-55 bg-[#F7F2E2] group rounded-t-full flex flex-col items-center justify-center hover:bg-[#3F9065] hover:text-white! duration-600 cursor-pointer">
+                <div className="h-34.25 md:w-55.75 xl:w-43.75 md:h-55 mx-auto bg-[#F7F2E2] group rounded-t-full flex flex-col items-center justify-center hover:bg-[#3F9065] hover:text-white! duration-600 cursor-pointer">
                   <img
                     src={dish.image}
                     alt={dish.title}

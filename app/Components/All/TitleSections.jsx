@@ -1,6 +1,6 @@
 export function TitleSections({ children, subtitle, scale }) {
   return (
-    <div className="px-4 text-center mt-16">
+    <div className="px-4 xl:px-12 text-center mt-16">
       {children}
       <p className="text-[14px] md:text-[18px] my-3 text-[#2F2F2F] font-light">
         {subtitle}

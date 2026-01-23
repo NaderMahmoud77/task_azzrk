@@ -34,15 +34,15 @@ export function SliderHero() {
   return (
     <>
       {/* Slider */}
-      <div className="mt-7">
+      <div className="mt-7 xl:px-12">
         <Swiper
           spaceBetween={30}
           effect={"fade"}
           navigation={true}
-          autoplay={{ delay: 1500, disableOnInteraction: false }}
+          autoplay={{ delay: 1500, pauseOnMouseEnter: true }}
           loop
           modules={[EffectFade, Navigation, Autoplay]}
-          className="custom-swiper w-full h-39.5 md:h-121.5 rounded-[500px] outline-[#FF9924] outline-2 border-3 lg:border-8 border-black"
+          className="custom-swiper w-full h-39.5 md:h-70.5 lg:h-121.5 rounded-[500px] outline-[#FF9924] outline-2 border-3 lg:border-8 border-black"
         >
           {slides.map((slide) => (
             <SwiperSlide key={slide.id}>
